@@ -13,8 +13,8 @@ const demoBoard = [
     title: "To Do",
     cards: [
       "Drag me to another column",
-      "Click a card to rename it",
-      "Add a new list on the right",
+      "Add a card with the field above",
+      "Create a new list at the top",
     ],
   },
   {
